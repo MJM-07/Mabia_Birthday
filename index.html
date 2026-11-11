@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Mabia Nahar Mishu 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=DM+Sans:wght@400;500;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="balloons" id="balloons" aria-hidden="true"></div>
+
+<!-- Opening screen (a tap is needed so the browser allows the song to play) -->
+<div class="splash" id="splash">
+  <div class="splash-box">
+    <div class="gift" aria-hidden="true">🎁</div>
+    <h2>A surprise for Mishu</h2>
+    <button class="btn" id="openBtn">Open your gift</button>
+  </div>
+</div>
+
+<button class="music" id="musicBtn" aria-label="Play or pause the song" title="Play / pause song">♪</button>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="photo-wrap">
+      <div class="ring" aria-hidden="true"></div>
+      <img id="heroPhoto" class="hero-photo" src="images/Birthday girl.jpeg" alt="Mabia Nahar Mishu">
+      <span class="crown" aria-hidden="true">👑</span>
+    </div>
+    <h1>
+      <span class="hb">Happy Birthday</span>
+      <span class="name">Mabia Nahar Mishu</span>
+    </h1>
+    <p class="lead">Today the whole day belongs to you. May it be full of laughter, love and cake.</p>
+    <a href="#cake" class="btn ghost">Make a wish</a>
+  </section>
+
+  <!-- CAKE -->
+  <section class="cake-sec" id="cake">
+    <h2>Make a wish, then blow out the candles</h2>
+    <div class="cake" id="cake">
+      <div class="candles">
+        <i class="candle"><b class="flame"></b></i>
+        <i class="candle"><b class="flame"></b></i>
+        <i class="candle"><b class="flame"></b></i>
+        <i class="candle"><b class="flame"></b></i>
+        <i class="candle"><b class="flame"></b></i>
+      </div>
+      <div class="tier t3"></div>
+      <div class="tier t2"></div>
+      <div class="tier t1"></div>
+      <div class="plate"></div>
+    </div>
+    <button class="btn" id="blowBtn">Blow out the candles</button>
+    <p class="wish-done" id="wishDone" hidden>Your wish is on its way. 🌟</p>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-sec" id="gallerySec">
+    <h2>Moments worth keeping</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- MESSAGE -->
+  <section class="message">
+    <div class="card letter">
+      <p class="note">A little note</p>
+      <h2 class="letter__script">Dear Big Sis,</h2>
+      <p class="letter__text">Happy birthday. I hope today feels like a warm hug — slow mornings, your favourite food, and people who adore you. Thank you for being the kind of person who makes ordinary days feel special.</p>
+      <p class="letter__text">May this new year bring you softness where you need rest, courage where you need to grow, and a hundred reasons to laugh out loud. You deserve every good thing that's coming. Keep shining, keep dreaming, and never forget how loved you are.</p>
+      <p class="sign letter__sign">With all my love ♡</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Made with <span class="footer__heart" aria-hidden="true">♥</span> for <strong>Mabia Nahar Mishu</strong></p>
+      <p class="footer__small">Happy Birthday — may this year be your best one yet 🎂</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <img id="lbImg" alt="">
+</div>
+
+<audio id="song" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
